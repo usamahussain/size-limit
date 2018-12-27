@@ -16,4 +16,4 @@ module.exports = {
     runtimeChunk: true
   },
   mode: 'development'
-}
+};
